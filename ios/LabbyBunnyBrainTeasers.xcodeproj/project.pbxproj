@@ -8,10 +8,16 @@
 
 /* Begin PBXBuildFile section */
 		052A36358AD4DB8DE711FCF7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		092CECB161EC4BD5A1882AD6 /* NotoSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 81CB666A66F34E859605E773 /* NotoSans-Regular.ttf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-LabbyBunnyBrainTeasers.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-LabbyBunnyBrainTeasers.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		5921C0DE859B440E8B6C46E7 /* NotoSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F62697293F134044A4FE9C39 /* NotoSans-ExtraBold.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		C9433DD1FE7B4F599EE9B329 /* NotoSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6DB1FAA71DE54393B4C07C96 /* NotoSans-Bold.ttf */; };
+		C95EE42F8D024F469C8643AE /* NotoSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4C41BEFAD6494F9985A1F346 /* NotoSans-Medium.ttf */; };
+		E8448767C89C4989BEED6CC0 /* NotoSans-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2295319FA539485AACFA975B /* NotoSans-Black.ttf */; };
+		F4ECE3D4419345B7920A84E4 /* NotoSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D310ACA8EE1045D588D47947 /* NotoSans-SemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,12 +25,18 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = LabbyBunnyBrainTeasers/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = LabbyBunnyBrainTeasers/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = LabbyBunnyBrainTeasers/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2295319FA539485AACFA975B /* NotoSans-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "NotoSans-Black.ttf"; path = "../assets/f/NotoSans-Black.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-LabbyBunnyBrainTeasers.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LabbyBunnyBrainTeasers.debug.xcconfig"; path = "Target Support Files/Pods-LabbyBunnyBrainTeasers/Pods-LabbyBunnyBrainTeasers.debug.xcconfig"; sourceTree = "<group>"; };
+		4C41BEFAD6494F9985A1F346 /* NotoSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "NotoSans-Medium.ttf"; path = "../assets/f/NotoSans-Medium.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-LabbyBunnyBrainTeasers.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LabbyBunnyBrainTeasers.release.xcconfig"; path = "Target Support Files/Pods-LabbyBunnyBrainTeasers/Pods-LabbyBunnyBrainTeasers.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-LabbyBunnyBrainTeasers.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-LabbyBunnyBrainTeasers.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DB1FAA71DE54393B4C07C96 /* NotoSans-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "NotoSans-Bold.ttf"; path = "../assets/f/NotoSans-Bold.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = LabbyBunnyBrainTeasers/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LabbyBunnyBrainTeasers/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		81CB666A66F34E859605E773 /* NotoSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "NotoSans-Regular.ttf"; path = "../assets/f/NotoSans-Regular.ttf"; sourceTree = "<group>"; };
+		D310ACA8EE1045D588D47947 /* NotoSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "NotoSans-SemiBold.ttf"; path = "../assets/f/NotoSans-SemiBold.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F62697293F134044A4FE9C39 /* NotoSans-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "NotoSans-ExtraBold.ttf"; path = "../assets/f/NotoSans-ExtraBold.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +87,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				EF128285E5D34F1D8583D5DB /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +109,20 @@
 				5709B34CF0A7D63546082F79 /* Pods-LabbyBunnyBrainTeasers.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		EF128285E5D34F1D8583D5DB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				81CB666A66F34E859605E773 /* NotoSans-Regular.ttf */,
+				4C41BEFAD6494F9985A1F346 /* NotoSans-Medium.ttf */,
+				2295319FA539485AACFA975B /* NotoSans-Black.ttf */,
+				6DB1FAA71DE54393B4C07C96 /* NotoSans-Bold.ttf */,
+				D310ACA8EE1045D588D47947 /* NotoSans-SemiBold.ttf */,
+				F62697293F134044A4FE9C39 /* NotoSans-ExtraBold.ttf */,
+			);
+			name = Resources;
+			path = "";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -161,6 +188,12 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				052A36358AD4DB8DE711FCF7 /* PrivacyInfo.xcprivacy in Resources */,
+				092CECB161EC4BD5A1882AD6 /* NotoSans-Regular.ttf in Resources */,
+				C95EE42F8D024F469C8643AE /* NotoSans-Medium.ttf in Resources */,
+				E8448767C89C4989BEED6CC0 /* NotoSans-Black.ttf in Resources */,
+				C9433DD1FE7B4F599EE9B329 /* NotoSans-Bold.ttf in Resources */,
+				F4ECE3D4419345B7920A84E4 /* NotoSans-SemiBold.ttf in Resources */,
+				5921C0DE859B440E8B6C46E7 /* NotoSans-ExtraBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
