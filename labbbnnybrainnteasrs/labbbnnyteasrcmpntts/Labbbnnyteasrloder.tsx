@@ -5,6 +5,7 @@ import {ScrollView, StyleSheet, View} from 'react-native';
 import {useNavigation} from '@react-navigation/native';
 
 import {Animated} from 'react-native';
+import LinearGradient from 'react-native-linear-gradient';
 
 const Labbbnnyteasrloder = () => {
   const navigation = useNavigation();
@@ -38,31 +39,33 @@ const Labbbnnyteasrloder = () => {
   }, [labbbnnyteasPulse]);
 
   return (
-    <View style={styles.labbbnnyteasrloderImageBackground}>
+    <LinearGradient
+      colors={['rgba(2, 128, 67, 0.8)', 'rgb(1, 34, 29)']}
+      style={styles.labbbnnyteasrloderImageBackground}>
       <ScrollView
         contentContainerStyle={styles.labbbnnyteasrloderScrollContent}
         showsVerticalScrollIndicator={false}>
         <View style={styles.labbbnnyteasrloderWebviewDock}>
           <Animated.Image
-            source={require('../../assets/iimg/labbbnnyteasrriddldr.png')}
-            style={{
-              transform: [
-                {
-                  scale: labbbnnyteasPulse.interpolate({
-                    inputRange: [0, 1],
-                    outputRange: [1, 1.06],
-                  }),
-                },
-              ],
-              opacity: labbbnnyteasPulse.interpolate({
-                inputRange: [0, 1],
-                outputRange: [0.9, 1],
-              }),
-            }}
+            source={require('../../assets/iimg/labbbnnytcicon.png')}
+            style={[
+              {width: 220, height: 220, borderRadius: 52},
+              {
+                transform: [
+                  {
+                    scale: labbbnnyteasPulse.interpolate({
+                      inputRange: [0, 1],
+                      outputRange: [1, 1.06],
+                    }),
+                  },
+                ],
+              },
+            ]}
+            resizeMode="contain"
           />
         </View>
       </ScrollView>
-    </View>
+    </LinearGradient>
   );
 };
 
@@ -71,7 +74,6 @@ export default Labbbnnyteasrloder;
 const styles = StyleSheet.create({
   labbbnnyteasrloderImageBackground: {
     flex: 1,
-    backgroundColor: '#014237',
   },
   labbbnnyteasrloderScrollContent: {
     flexGrow: 1,

@@ -79,7 +79,7 @@ android {
 
     namespace "com.labbybunnybrainteasers"
     defaultConfig {
-        applicationId "com.labbybunnybrainteasers"
+        applicationId "com.labbybunnymindquest"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
