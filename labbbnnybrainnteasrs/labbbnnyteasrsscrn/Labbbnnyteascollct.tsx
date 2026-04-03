@@ -7,7 +7,7 @@ import {captureRef} from 'react-native-view-shot';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {
-  Alert,
+  Animated,
   Image,
   Pressable,
   StyleSheet,
@@ -26,6 +26,7 @@ type LabbbnnyteasWallpaper = {
 };
 
 const LabbbnnyteasCarrotsKey = 'labbbnnyteas_carrots_v1';
+const LabbbnnyteasDefaultCarrots = 20;
 const LabbbnnyteasOwnedWallpapersKey = 'labbbnnyteas_owned_wallpapers_v1';
 
 const LabbbnnyteasPad3 = (n: number) => String(Math.max(0, n)).padStart(3, '0');
@@ -94,20 +95,64 @@ const Labbbnnyteascollct = () => {
     [],
   );
 
-  const [labbbnnyteasCarrots, setLabbbnnyteasCarrots] = useState(0);
+  const [labbbnnyteasCarrots, setLabbbnnyteasCarrots] = useState(
+    LabbbnnyteasDefaultCarrots,
+  );
   const [labbbnnyteasOwnedIds, setLabbbnnyteasOwnedIds] = useState<string[]>(
     [],
   );
   const [labbbnnyteasActiveId, setLabbbnnyteasActiveId] = useState<
     string | null
   >(null);
+  const [labbbnnyteasShakingId, setLabbbnnyteasShakingId] = useState<
+    string | null
+  >(null);
   const labbbnnyteasImageRef = useRef(null);
+  const labbbnnyteasShakeX = useRef(new Animated.Value(0)).current;
+
+  const labbbnnyteasRunTileShake = (itemId: string) => {
+    labbbnnyteasShakeX.stopAnimation();
+    setLabbbnnyteasShakingId(itemId);
+    labbbnnyteasShakeX.setValue(0);
+    Animated.sequence([
+      Animated.timing(labbbnnyteasShakeX, {
+        toValue: 10,
+        duration: 45,
+        useNativeDriver: true,
+      }),
+      Animated.timing(labbbnnyteasShakeX, {
+        toValue: -10,
+        duration: 45,
+        useNativeDriver: true,
+      }),
+      Animated.timing(labbbnnyteasShakeX, {
+        toValue: 8,
+        duration: 40,
+        useNativeDriver: true,
+      }),
+      Animated.timing(labbbnnyteasShakeX, {
+        toValue: -8,
+        duration: 40,
+        useNativeDriver: true,
+      }),
+      Animated.timing(labbbnnyteasShakeX, {
+        toValue: 0,
+        duration: 50,
+        useNativeDriver: true,
+      }),
+    ]).start(({finished}) => {
+      if (finished) {
+        setLabbbnnyteasShakingId(null);
+      }
+    });
+  };
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       const stored = await LabbbnnyteasLoadNumber(LabbbnnyteasCarrotsKey);
-      const initial = stored === null ? 20 : stored;
+      const initial =
+        stored === null ? LabbbnnyteasDefaultCarrots : stored;
       if (stored === null) {
         await AsyncStorage.setItem(LabbbnnyteasCarrotsKey, String(initial));
       }
@@ -157,10 +202,7 @@ const Labbbnnyteascollct = () => {
       return;
     }
     if (labbbnnyteasCarrots < item.price) {
-      Alert.alert(
-        'Not enough carrots',
-        'Play the attention game to earn more.',
-      );
+      labbbnnyteasRunTileShake(item.id);
       return;
     }
     const nextCarrots = labbbnnyteasCarrots - item.price;
@@ -250,9 +292,15 @@ const Labbbnnyteascollct = () => {
           {wallpapers.map(item => {
             const isOwned = ownedSet.has(item.id);
             const isActive = labbbnnyteasActiveId === item.id;
+            const labbbnnyteasTileShakeStyle =
+              labbbnnyteasShakingId === item.id
+                ? {transform: [{translateX: labbbnnyteasShakeX}]}
+                : undefined;
             return (
-              <Pressable
+              <Animated.View
                 key={item.id}
+                style={[styles.labbbnnyteasTileOuter, labbbnnyteasTileShakeStyle]}>
+              <Pressable
                 onPress={() => labbbnnyteasOnTapWallpaper(item)}
                 style={styles.labbbnnyteasTile}>
                 <Image
@@ -291,6 +339,7 @@ const Labbbnnyteascollct = () => {
                   </View>
                 )}
               </Pressable>
+              </Animated.View>
             );
           })}
         </View>
@@ -411,8 +460,11 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     rowGap: 18,
   },
-  labbbnnyteasTile: {
+  labbbnnyteasTileOuter: {
     width: '47%',
+  },
+  labbbnnyteasTile: {
+    width: '100%',
     borderRadius: 15,
     borderWidth: 1,
     borderColor: '#07B98F',

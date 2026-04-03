@@ -85,14 +85,14 @@ const styles = StyleSheet.create({
   labbbnnyteasHero: {
     flexDirection: 'row',
     gap: 7,
-    alignItems: 'stretch',
+    alignItems: 'center',
     width: '88%',
     alignSelf: 'center',
     marginBottom: 18,
   },
   labbbnnyteasHeroRabbitWrap: {
     width: 108,
-    height: 141,
+    height: 140,
     borderRadius: 15,
     borderWidth: 1,
     borderColor: '#07B98F',

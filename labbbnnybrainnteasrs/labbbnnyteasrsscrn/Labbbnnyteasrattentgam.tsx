@@ -33,6 +33,7 @@ type LabbbnnyteasCard = {
 };
 
 const LabbbnnyteasCarrotsKey = 'labbbnnyteas_carrots_v1';
+const LabbbnnyteasDefaultCarrots = 20;
 
 const LabbbnnyteasBunnies: LabbbnnyteasBunnyMeta[] = [
   {id: 'smart', image: require('../../assets/iimg/labbbnnyteasrrb1.png')},
@@ -55,11 +56,22 @@ const LabbbnnyteasShuffle = <T,>(arr: T[]) => {
 
 const LabbbnnyteasLoadCarrots = async (): Promise<number> => {
   const raw = await AsyncStorage.getItem(LabbbnnyteasCarrotsKey);
-  if (!raw) {
-    return 0;
+  if (raw === null || raw === '') {
+    await AsyncStorage.setItem(
+      LabbbnnyteasCarrotsKey,
+      String(LabbbnnyteasDefaultCarrots),
+    );
+    return LabbbnnyteasDefaultCarrots;
   }
   const n = Number(raw);
-  return Number.isFinite(n) ? n : 0;
+  if (!Number.isFinite(n)) {
+    await AsyncStorage.setItem(
+      LabbbnnyteasCarrotsKey,
+      String(LabbbnnyteasDefaultCarrots),
+    );
+    return LabbbnnyteasDefaultCarrots;
+  }
+  return n;
 };
 
 const LabbbnnyteasAddCarrots = async (delta: number) => {
@@ -521,7 +533,7 @@ const styles = StyleSheet.create({
   labbbnnyteasTopRow: {
     flexDirection: 'row',
     gap: 7,
-    alignItems: 'stretch',
+    alignItems: 'center',
     width: '88%',
     alignSelf: 'center',
   },

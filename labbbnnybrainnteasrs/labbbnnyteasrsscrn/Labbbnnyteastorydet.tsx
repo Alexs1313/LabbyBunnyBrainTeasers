@@ -175,14 +175,14 @@ const Labbbnnyteastorydet = () => {
     );
   }, [labbbnnyteasStoryId]);
 
-  const [fav, setFav] = useState(false);
+  const [labbbnnyteasFav, setLabbbnnyteasFav] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       const ids = await LabbbnnyteasLoadFav();
       if (!cancelled) {
-        setFav(ids.includes(labbbnnyteasStoryId));
+        setLabbbnnyteasFav(ids.includes(labbbnnyteasStoryId));
       }
     })();
     return () => {
@@ -197,7 +197,7 @@ const Labbbnnyteastorydet = () => {
         ? ids.filter(x => x !== story.id)
         : [story.id, ...ids];
       await LabbbnnyteasSaveFav(next);
-      setFav(next.includes(story.id));
+      setLabbbnnyteasFav(next.includes(story.id));
     } catch {
       console.log('fav error');
     }
@@ -271,7 +271,7 @@ const Labbbnnyteastorydet = () => {
             style={styles.labbbnnyteasBottomBtnSmall}>
             <Image
               source={
-                fav
+                labbbnnyteasFav
                   ? require('../../assets/iimg/labbbnnytesliked.png')
                   : require('../../assets/iimg/labbbnnytelike.png')
               }
