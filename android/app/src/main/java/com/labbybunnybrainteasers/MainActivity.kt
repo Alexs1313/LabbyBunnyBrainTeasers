@@ -1,4 +1,4 @@
-package com.labbybunnybrainteasers
+package com.labby.bunnyy.brain.teasers
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

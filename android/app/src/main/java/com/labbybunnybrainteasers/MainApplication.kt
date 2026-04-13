@@ -1,4 +1,4 @@
-package com.labbybunnybrainteasers
+package com.labby.bunnyy.brain.teasers
 
 import android.app.Application
 import com.facebook.react.PackageList
